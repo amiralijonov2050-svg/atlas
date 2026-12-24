@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Джарвис — ИИ-помощник по делам</title>
+  <meta name="description" content="Джарвис — голосовой ИИ-помощник по делам для Android, компьютера и iPhone. Дела по дням и важности, долги, сон, привычки. Русский и таджикский язык. Без рекламы и слежки.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f7fc">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="site">
+    <div class="wrap wide">
+      <a class="brand" href="./">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#2c55e0"/><rect x="19" y="10" width="10" height="18" rx="5" fill="#fff"/><path d="M14 24a10 10 0 0 0 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M24 34v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        Джарвис
+      </a>
+      <nav class="main" aria-label="Разделы сайта">
+        <ul>
+          <li><a href="./" aria-current="page">Главная</a></li>
+          <li><a href="install.html">Инструкция</a></li>
+          <li><a href="privacy.html">Конфиденциальность</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="content" class="landing">
+
+    <!-- ================= Первый экран ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
+      <div class="wrap wide hero-grid">
+        <div>
+          <p class="pill"><span class="dot" aria-hidden="true"></span>Русский и <span class="tg" lang="tg">тоҷикӣ</span> · без рекламы</p>
+          <h1 id="hero-title">Джарвис — <span class="grad-text">твой ИИ-помощник по делам</span></h1>
+          <p class="lead">Скажи «Привет, Джарвис» и говори обычными словами. Помощник запишет дело, разложит по дням и важности, напомнит вовремя, подскажет, кто тебе должен, и поможет наладить сон.</p>
+          <div class="hero-actions">
+            <a class="btn glow big" href="#get" data-cta>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              <span class="cta-text">Скачать</span>
+            </a>
+            <a class="btn secondary big" href="#how">Как это работает</a>
+          </div>
+          <ul class="hero-facts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Android, компьютер и iPhone</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Без аккаунтов</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Тёмная тема</li>
+          </ul>
+        </div>
+
+        <!-- Телефон нарисован на HTML/CSS. Это картинка-пример, поэтому скрыта от экранного диктора. -->
+        <div class="phone-stage" aria-hidden="true">
+          <div class="phone">
+            <div class="screen">
+              <div class="scr-head"><b>Сегодня</b><span>пт, 19 дек</span></div>
+              <div class="bubble">«Джарвис, завтра в 9 позвонить маме»</div>
+              <div class="task t1"><span class="chk"></span><span class="t"><b>Позвонить маме</b><small>Завтра, 9:00</small></span><span class="tag">Важно</span></div>
+              <div class="task t2"><span class="chk"></span><span class="t"><b>Купить хлеб и молоко</b><small>Сегодня, 18:30</small></span><span class="tag">Дело</span></div>
+              <div class="task t3"><span class="chk"></span><span class="t"><b>Али должен 200 сомони</b><small>Долги</small></span><span class="tag">Долг</span></div>
+              <div class="task t4"><span class="chk"></span><span class="t"><b>Лечь спать в 23:00</b><small>Сон · 8 часов</small></span><span class="tag">Сон</span></div>
+              <div class="mic-area">
+                <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+                <div class="mic-label">Слушаю…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Выбор устройства ================= -->
+    <section class="section get" id="get" aria-labelledby="get-title">
+      <div class="wrap wide">
+        <p class="eyebrow">Скачать</p>
+        <h2 class="section-title" id="get-title">Выбери своё устройство</h2>
+        <p class="section-lead">На Android — приложение. На компьютере и iPhone — веб-версия, её можно поставить как значок, как обычное приложение.</p>
+
+        <div class="get-box">
+          <div class="devices" role="tablist" aria-label="Устройство">
+            <button class="device" type="button" role="tab" id="tab-android" aria-controls="panel-android" aria-selected="false" data-platform="android" data-cta-label="Скачать для Android">
+              <span class="mine" hidden>Твоё устройство</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+              Android
+            </button>
+            <button class="device" type="button" role="tab" id="tab-windows" aria-controls="panel-windows" aria-selected="false" tabindex="-1" data-platform="windows" data-cta-label="Установить на Windows">
+              <span class="mine" hidden>Твоё устройство</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              Windows
+            </button>
+            <button class="device" type="button" role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="false" tabindex="-1" data-platform="mac" data-cta-label="Установить на Mac">
+              <span class="mine" hidden>Твоё устройство</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+              Mac
+            </button>
+            <button class="device" type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="false" tabindex="-1" data-platform="iphone" data-cta-label="Установить на iPhone">
+              <span class="mine" hidden>Твоё устройство</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 5.5h4"/></svg>
+              iPhone
+            </button>
+          </div>
+
+          <div class="device-panel first" role="tabpanel" id="panel-android" aria-labelledby="tab-android" tabindex="0">
+            <h3>Android <span class="soon">Скоро</span></h3>
+            <p>Приложение для Android 8 и новее. Файл APK скоро появится на странице скачивания. Других способов получить приложение нет: файлы из чатов и с других сайтов не ставь.</p>
+            <div class="actions">
+              <a class="btn" href="download/">Страница скачивания</a>
+              <a class="btn secondary" href="install.html">Как установить</a>
+            </div>
+            <!-- ВЕРСИЯ: при каждом выпуске меняй номер ниже вместе с update.json и download/index.html -->
+            <p class="muted">Версия <strong>0.4.0</strong>. Обновления приложение ставит само.</p>
+          </div>
+
+          <div class="device-panel" role="tabpanel" id="panel-windows" aria-labelledby="tab-windows" tabindex="0">
+            <h3>Windows</h3>
+            <p>Ставится прямо с сайта, без файла установки: нужен браузер Chrome или Edge (он уже есть в Windows).</p>
+            <ol>
+              <li>Нажми кнопку ниже, откроется Джарвис.</li>
+              <li>В окошке нажми <span class="path">Установить</span>.</li>
+              <li>Значок «Джарвис» появится в меню «Пуск». Дальше открывай его как обычную программу, интернет для этого не нужен.</li>
+            </ol>
+            <div class="actions"><a class="btn" href="app/#install">Установить на компьютер</a><a class="btn secondary" href="app/">Открыть в браузере</a></div>
+            <p class="muted"><strong>Сейчас:</strong> дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом включатся, когда заработает сервер помощника.</p>
+            <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
+          </div>
+
+          <div class="device-panel" role="tabpanel" id="panel-mac" aria-labelledby="tab-mac" tabindex="0">
+            <h3>Mac</h3>
+            <ol>
+              <li>Нажми кнопку ниже, откроется Джарвис.</li>
+              <li>В Chrome и Edge нажми <span class="path">Установить</span>. В Safari (macOS Sonoma и новее) — <span class="path">Файл → Добавить в Dock</span>.</li>
+              <li>Дальше открывай Джарвиса из Dock или Launchpad, как обычную программу.</li>
+            </ol>
+            <div class="actions"><a class="btn" href="app/#install">Установить на Mac</a><a class="btn secondary" href="app/">Открыть в браузере</a></div>
+            <p class="muted"><strong>Сейчас:</strong> дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом включатся, когда заработает сервер помощника.</p>
+            <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
+          </div>
+
+          <div class="device-panel" role="tabpanel" id="panel-iphone" aria-labelledby="tab-iphone" tabindex="0">
+            <h3>iPhone и iPad</h3>
+            <ol>
+              <li>Открой веб-версию в браузере <strong>Safari</strong>.</li>
+              <li>Нажми кнопку <span class="path">Поделиться</span> (квадрат со стрелкой вверх).</li>
+              <li>Выбери <span class="path">На экран «Домой»</span> и нажми «Добавить».</li>
+            </ol>
+            <div class="actions"><a class="btn" href="app/">Открыть веб-версию</a></div>
+            <p class="muted"><strong>Сейчас:</strong> дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом включатся, когда заработает сервер помощника.</p>
+            <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Возможности ================= -->
+    <section class="section alt" id="features" aria-labelledby="features-title">
+      <div class="wrap wide">
+        <p class="eyebrow">Возможности</p>
+        <h2 class="section-title" id="features-title">Всё важное — <span class="grad-text">в одном помощнике</span></h2>
+        <p class="section-lead">Говори как с человеком. Помощник сам поймёт, что это: дело, долг, привычка или сон.</p>
+        <ul class="feature-grid">
+          <li class="feature reveal">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M8 14h3M8 17h6"/></svg></span>
+            <h3>Дела по дням и важности</h3>
+            <p>Сегодня, завтра или любой день. Важное — наверху, напоминание — точно в срок.</p>
+          </li>
+          <li class="feature reveal ic-pink">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 7h15a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M3 7l12-4 2 4"/><circle cx="16.5" cy="14" r="1.5"/></svg></span>
+            <h3>Долги</h3>
+            <p>Кто сколько должен тебе и кому должен ты. Спроси голосом: «Кто мне должен?»</p>
+          </li>
+          <li class="feature reveal ic-violet">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><path d="M15 4h3l-3 3h3"/></svg></span>
+            <h3>Сон</h3>
+            <p>Помогает ложиться и вставать в одно время и напоминает, когда пора спать.</p>
+          </li>
+          <li class="feature reveal ic-teal">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></span>
+            <h3>Ежедневные привычки</h3>
+            <p>Зарядка, вода, чтение — отмечай, что сделано сегодня, и не теряй серию.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+            <h3>Голос на русском и таджикском</h3>
+            <p>«Привет, Джарвис» телефон Android слышит сам, без интернета. Говори по-русски или по-таджикски.</p>
+            <span class="badge-exp"><span lang="tg">тоҷикӣ</span> — экспериментально</span>
+          </li>
+          <li class="feature reveal ic-teal">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 11a8 8 0 0 1 13.7-5.6L20 7.5"/><path d="M20 3v4.5h-4.5"/><path d="M20 13a8 8 0 0 1-13.7 5.6L4 16.5"/><path d="M4 21v-4.5h4.5"/><rect x="9.5" y="11" width="5" height="4" rx="1"/><path d="M10.5 11v-1a1.5 1.5 0 0 1 3 0v1"/></svg></span>
+            <h3>Синхронизация с шифрованием</h3>
+            <p>Одни и те же дела на телефоне и компьютере. Всё шифруется на устройстве — сервер не может прочитать.</p>
+            <span class="badge-exp">скоро</span>
+          </li>
+          <li class="feature reveal ic-violet">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></span>
+            <h3>Тёмная тема</h3>
+            <p>Светлая, тёмная, чёрная или как в системе. Размер текста тоже можно поменять.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 20v-8M12 20V4M19 20v-5"/></svg></span>
+            <h3>Статистика</h3>
+            <p>Сколько сделано и просрочено, сколько дней подряд ты в деле, как идут привычки. Считается на твоём устройстве.</p>
+          </li>
+          <li class="feature reveal ic-pink">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7-.4 1-1.2 2.3-2.4 3.5M6.6 6.6C4.5 8 3 10 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span>
+            <h3>Без рекламы и слежки</h3>
+            <p>Нет рекламы, аккаунтов и счётчиков. Дела хранятся на твоём устройстве.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= Как это работает ================= -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap wide">
+        <p class="eyebrow">Как это работает</p>
+        <h2 class="section-title" id="how-title">Четыре шага — и дела под контролем</h2>
+        <p class="section-lead">Не нужно ничего настраивать часами. Помощник сам проведёт по шагам при первом запуске.</p>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="num" aria-hidden="true">1</span>
+            <div class="step-card"><h3>Установи</h3><p>На Android — приложение, на компьютере и iPhone — веб-версия значком.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="num" aria-hidden="true">2</span>
+            <div class="step-card"><h3>Скажи «Привет, Джарвис»</h3><p>Или нажми на микрофон. Помощник ответит: «Слушаю».</p></div>
+          </li>
+          <li class="reveal">
+            <span class="num" aria-hidden="true">3</span>
+            <div class="step-card"><h3>Говори как обычно</h3><p><q>Завтра в 9 позвонить маме</q>, <q>Али должен мне 200 сомони</q>.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="num" aria-hidden="true">4</span>
+            <div class="step-card"><h3>Помощник всё сделает</h3><p>Запишет в нужный день, расставит по важности и напомнит вовремя.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= Приватность ================= -->
+    <section class="section alt" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap wide">
+        <div class="privacy-card reveal">
+          <div class="privacy-inner">
+            <svg class="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+            <div>
+              <h2 id="privacy-title">Твои дела — только твои</h2>
+              <p>Мы не показываем рекламу и не следим за тобой. Но честно: чтобы понять команду, помощник отправляет ИИ Google Gemini текст команды и часть дел. Если выбран таджикский язык, туда же уходит звук фразы — только для распознавания.</p>
+              <p><a class="btn secondary" href="privacy.html">Подробно о данных</a></p>
+            </div>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Дела хранятся на твоём устройстве.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Нет аккаунтов, рекламы и аналитики — ни в приложении, ни на сайте.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Сервер помощника не сохраняет текст запросов и звук.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Слово «Джарвис» распознаётся на телефоне, без интернета.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Вопросы ================= -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wide">
+        <p class="eyebrow">Вопросы</p>
+        <h2 class="section-title" id="faq-title">Частые вопросы</h2>
+        <div class="faq">
+          <details>
+            <summary>Это бесплатно?</summary>
+            <div class="answer">
+              <p>Да. Чтобы бесплатных запросов к ИИ хватало всем, их число в день ограничено. Если лимит закончился, помощник скажет об этом — попробуй позже или завтра.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Понимает ли помощник таджикский язык?</summary>
+            <div class="answer">
+              <p>Да, пока экспериментально. В настройках голоса выбери язык <span lang="tg">«Тоҷикӣ»</span> или «Авто». Тогда звук фразы (до 20 секунд) отправляется через сервер помощника в Google Gemini, чтобы превратить его в текст. Сервер звук не сохраняет.</p>
+              <p>Распознавание может ошибаться — проверяй, что записалось. Слово «Джарвис» телефон по-прежнему слышит сам, без интернета.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Нужен ли интернет?</summary>
+            <div class="answer">
+              <p>Чтобы ИИ понял команду — да. Без интернета команда сохранится как заметка и отправится позже. Список дел и напоминания работают и без интернета.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Где хранятся мои дела?</summary>
+            <div class="answer">
+              <p>На твоём устройстве. Чтобы понять команду, ИИ получает текст команды и часть дел. Что именно и куда — подробно на странице <a href="privacy.html">Конфиденциальность</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Есть ли версия для iPhone и компьютера?</summary>
+            <div class="answer">
+              <p>Да, это веб-версия. Её можно поставить как программу: на компьютере — через Chrome или Edge, на iPhone — через Safari. Как — смотри в блоке <a href="#get">«Выбери своё устройство»</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Как обновлять приложение на Android?</summary>
+            <div class="answer">
+              <p>Скачивать заново не нужно. Приложение само проверяет обновления раз в день. Проверить вручную: <span class="path">Настройки → Обновления → Проверить обновление</span>. Новая версия встанет поверх старой, все данные сохранятся.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Безопасно ли ставить APK не из Google Play?</summary>
+            <div class="answer">
+              <p>Скачивай только со <a href="download/">страницы скачивания</a> этого сайта. Там же будет отпечаток подписи, чтобы проверить файл. Если кто-то просит удалить приложение и поставить «новое» из чата — это обман.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Финальный призыв ================= -->
+    <section class="section alt final" aria-labelledby="final-title">
+      <div class="wrap wide">
+        <h2 class="section-title" id="final-title">Попробуй — <span class="grad-text">скажи «Привет, Джарвис»</span></h2>
+        <p class="section-lead">Меньше забытых дел и долгов, больше сна. Без рекламы и слежки.</p>
+        <div class="actions">
+          <a class="btn glow big" href="#get">Выбрать устройство</a>
+          <a class="btn secondary big" href="install.html">Инструкция</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap wide foot-grid">
+      <div>
+        <a class="brand" href="./">
+          <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#2c55e0"/><rect x="19" y="10" width="10" height="18" rx="5" fill="#fff"/><path d="M14 24a10 10 0 0 0 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M24 34v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+          Джарвис — ИИ-помощник по делам
+        </a>
+        <p>Без рекламы и без трекеров.</p>
+      </div>
+      <div>
+        <a href="./">Главная</a> ·
+        <a href="install.html">Инструкция</a> ·
+        <a href="privacy.html">Конфиденциальность</a> ·
+        <a href="download/">Скачать</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
