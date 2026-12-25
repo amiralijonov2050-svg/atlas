@@ -4,6 +4,7 @@
 
 - Сайт: https://amiralijonov2050-svg.github.io/atlas/
 - Веб-версия: https://amiralijonov2050-svg.github.io/atlas/app/
+- Скачать для Android: https://amiralijonov2050-svg.github.io/atlas/download/
 - Конфиденциальность: https://amiralijonov2050-svg.github.io/atlas/privacy.html
 
 Папку `app/` создаёт сборка, руками её не править.
