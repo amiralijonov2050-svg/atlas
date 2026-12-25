@@ -1,7 +1,7 @@
 /* ИИ-помощник: сервис-воркер (собран автоматически). */
 'use strict';
-const CACHE = 'aihelper-kl63nt';
-const PRECACHE = ["./","assets/download-BIXlik80.js","assets/main-jTRtsj-t.js","assets/styles-CP7FMTEH.css","assets/styles-HRzgUvF9.js","download.html","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest"];
+const CACHE = 'aihelper-rkp0nw';
+const PRECACHE = ["./","assets/download-B51DfR_y.js","assets/main-BVOeFF2w.js","assets/styles-BnIfwKW_.css","assets/styles-BpeCuVHt.js","download.html","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest"];
 const swDecision = function swDecision(method, url, scopeUrl, hasAuth, isNavigation, precache) {
   if (method !== "GET" || hasAuth) return "skip";
   const u = new URL(url);

@@ -1,9 +1,9 @@
-# Джарвис
+# Атлас
 
-Сайт и веб-версия помощника «Джарвис»: дела, долги, привычки, сон и статистика.
+Сайт и веб-версия помощника «Атлас»: дела, календарь, дни рождения, долги, привычки, сон и статистика.
 
-- Сайт: https://amiralijonov2050-svg.github.io/jarvis/
-- Веб-версия: https://amiralijonov2050-svg.github.io/jarvis/app/
-- Конфиденциальность: https://amiralijonov2050-svg.github.io/jarvis/privacy.html
+- Сайт: https://amiralijonov2050-svg.github.io/atlas/
+- Веб-версия: https://amiralijonov2050-svg.github.io/atlas/app/
+- Конфиденциальность: https://amiralijonov2050-svg.github.io/atlas/privacy.html
 
 Папку `app/` создаёт сборка, руками её не править.
