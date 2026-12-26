@@ -1,7 +1,7 @@
 /* ИИ-помощник: сервис-воркер (собран автоматически). */
 'use strict';
-const CACHE = 'aihelper-rkp0nw';
-const PRECACHE = ["./","assets/download-B51DfR_y.js","assets/main-BVOeFF2w.js","assets/styles-BnIfwKW_.css","assets/styles-BpeCuVHt.js","download.html","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest"];
+const CACHE = 'aihelper-1g8lslf';
+const PRECACHE = ["./","assets/download-BPsecpjJ.js","assets/golos-text-cyrillic-ext-wght-normal-CthCu8M5.woff2","assets/golos-text-cyrillic-wght-normal-CNrp4wrh.woff2","assets/golos-text-latin-wght-normal-khihrcgy.woff2","assets/main-DiYcbk6X.js","assets/oranienbaum-cyrillic-400-normal-CYeU00_K.woff2","assets/oranienbaum-latin-400-normal-DbTknxQd.woff2","assets/styles-Ch0NftV7.js","assets/styles-cgognRKV.css","download.html","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest"];
 const swDecision = function swDecision(method, url, scopeUrl, hasAuth, isNavigation, precache) {
   if (method !== "GET" || hasAuth) return "skip";
   const u = new URL(url);

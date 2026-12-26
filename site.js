@@ -44,8 +44,6 @@
     var toggles = document.querySelectorAll('.theme-toggle');
     function syncToggles() {
       var dark = isDark();
-      var meta = document.querySelector('meta[name="theme-color"]:not([media])');
-      if (meta) meta.setAttribute('content', dark ? '#0a0c14' : '#f5f7fc');
       for (var i = 0; i < toggles.length; i++) {
         toggles[i].setAttribute('aria-pressed', dark ? 'true' : 'false');
       }
@@ -65,26 +63,63 @@
     }
     syncToggles();
 
-    /* ---------- Появление блоков при прокрутке ---------- */
-    var reveal = document.querySelectorAll('.reveal');
-    var reduce = motionQuery && motionQuery.matches;
-    if (!reduce && 'IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
-      for (var r = 0; r < reveal.length; r++) io.observe(reveal[r]);
-    } else {
-      for (var s = 0; s < reveal.length; s++) reveal[s].classList.add('in');
+    /* ---------- «Небо дня»: место времени на дуге, 0 — подъём в 7:00, 1 — сон в 23:00 ---------- */
+    var WAKE = 7 * 60, BED = 23 * 60;
+    function draw(vault, minutes) {
+      var part = (minutes - WAKE) / (BED - WAKE);
+      var sun = vault.querySelector('.sun');
+      var night = part < 0 || part > 1;
+      sun.classList.toggle('moon', night);
+      var p = night ? 0.5 : part;
+      var a = Math.PI * (1 - p);
+      sun.style.left = (50 + 50 * Math.cos(a)) + '%';
+      sun.style.top = (night ? 40 : 100 - 100 * Math.sin(a)) + '%';
+      var d = '';
+      if (!night) {
+        for (var i = 0; i <= 60; i++) {
+          var b = Math.PI * (1 - p * i / 60);
+          d += (i ? 'L' : 'M') + (50 + 50 * Math.cos(b)).toFixed(2) + ' ' + (100 - 100 * Math.sin(b)).toFixed(2);
+        }
+      }
+      vault.querySelector('.passed').setAttribute('d', d);
     }
-    // При печати показываем всё сразу.
-    window.addEventListener('beforeprint', function () {
-      for (var p = 0; p < reveal.length; p++) reveal[p].classList.add('in');
-    });
+    function clock(m) { return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + Math.round(m % 60)).slice(-2); }
+
+    // Первый экран: солнце стоит там, где оно у посетителя сейчас.
+    var hero = document.querySelector('.hero .vault');
+    if (hero) {
+      var tick = function () { var t = new Date(); draw(hero, t.getHours() * 60 + t.getMinutes()); };
+      tick();
+      window.setInterval(tick, 60000);
+    }
+
+    // «Один день»: солнце идёт по дуге вместе с прокруткой.
+    var sky = document.querySelector('.day-sky');
+    if (sky) {
+      var moments = Array.prototype.slice.call(document.querySelectorAll('.moments li'));
+      var at = moments.map(function (li) { var v = li.getAttribute('data-time').split(':'); return v[0] * 60 + +v[1]; });
+      var hours = sky.querySelector('.time');
+      var smooth = !(motionQuery && motionQuery.matches);
+      var waiting = false;
+      var follow = function () {
+        waiting = false;
+        var line = window.innerHeight * (window.innerWidth < 900 ? 0.45 : 0.5);
+        var mid = moments.map(function (li) { var r = li.getBoundingClientRect(); return r.top + r.height / 2; });
+        var i = 0;
+        while (i < mid.length - 1 && mid[i + 1] <= line) i++;
+        var minutes = at[i];
+        if (smooth && i < mid.length - 1 && line > mid[i]) minutes += (at[i + 1] - at[i]) * (line - mid[i]) / (mid[i + 1] - mid[i]);
+        draw(sky.querySelector('.vault'), minutes);
+        hours.textContent = clock(Math.round(minutes / 5) * 5);
+        var near = 0;
+        for (var k = 1; k < mid.length; k++) if (Math.abs(mid[k] - line) < Math.abs(mid[near] - line)) near = k;
+        for (var n = 0; n < moments.length; n++) moments[n].classList.toggle('now', n === near);
+      };
+      var ask = function () { if (!waiting) { waiting = true; window.requestAnimationFrame(follow); } };
+      window.addEventListener('scroll', ask, { passive: true });
+      window.addEventListener('resize', ask);
+      follow();
+    }
 
     /* ---------- Выбор устройства ---------- */
     var tablist = document.querySelector('.devices[role="tablist"]');
@@ -133,9 +168,6 @@
       mine = tablist.querySelector('[data-platform="' + platform + '"]');
     }
     if (mine) {
-      mine.classList.add('is-mine');
-      var badge = mine.querySelector('.mine');
-      if (badge) badge.hidden = false;
       var cta = document.querySelector('[data-cta]');
       var label = mine.getAttribute('data-cta-label');
       if (cta && label) cta.querySelector('.cta-text').textContent = label;

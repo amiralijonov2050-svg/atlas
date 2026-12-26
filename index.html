@@ -3,27 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Атлас — ИИ-помощник по делам</title>
-  <meta name="description" content="Атлас — голосовой ИИ-помощник по делам для Android, компьютера и iPhone. Дела по дням и важности, календарь, дни рождения, долги, сон, привычки. Русский и таджикский язык. Без рекламы и слежки.">
+  <title>Атлас — голосовой помощник по делам</title>
+  <meta name="description" content="Скажи один раз, Атлас напомнит. Голосовой помощник для дел, долгов, дней рождения и сна. Android, компьютер, iPhone. Русский и таджикский. Бесплатно и без рекламы.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Атлас — голосовой помощник по делам">
+  <meta property="og:description" content="Скажи один раз, Атлас напомнит. Дела, долги, дни рождения и сон. Бесплатно и без рекламы.">
+  <meta property="og:url" content="https://amiralijonov2050-svg.github.io/atlas/">
+  <meta property="og:image" content="https://amiralijonov2050-svg.github.io/atlas/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f5f7fc">
+  <meta name="theme-color" content="#14215c">
+  <link rel="icon" href="app/icons/favicon-32.png">
   <link rel="stylesheet" href="style.css">
   <script src="site.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Перейти к содержимому</a>
-  <header class="site">
+  <header class="site night">
     <div class="wrap wide">
       <a class="brand" href="./">
-        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#2c55e0"/><rect x="19" y="10" width="10" height="18" rx="5" fill="#fff"/><path d="M14 24a10 10 0 0 0 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M24 34v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 26h28M6 21a11 11 0 0 1 11-11"/><path d="M22.5 11.5A11 11 0 0 1 28 21" opacity=".45"/><circle cx="19.5" cy="9.5" r="4.2" fill="currentColor" stroke="none"/></svg>
         Атлас
       </a>
       <nav class="main" aria-label="Разделы сайта">
         <ul>
           <li><a href="./" aria-current="page">Главная</a></li>
           <li><a href="install.html">Инструкция</a></li>
-          <li><a href="privacy.html">Конфиденциальность</a></li>
+          <li><a href="privacy.html">Приватность</a></li>
         </ul>
       </nav>
       <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">
@@ -35,329 +45,230 @@
 
   <main id="content" class="landing">
 
-    <!-- ================= Первый экран ================= -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
-      <div class="wrap wide hero-grid">
-        <div>
-          <p class="pill"><span class="dot" aria-hidden="true"></span>Русский и <span class="tg" lang="tg">тоҷикӣ</span> · без рекламы</p>
-          <h1 id="hero-title">Атлас — <span class="grad-text">твой ИИ-помощник по делам</span></h1>
-          <p class="lead">Скажи «Привет, Атлас» и говори обычными словами. Помощник запишет дело, разложит по дням и важности, напомнит вовремя, подскажет, кто тебе должен, и поможет наладить сон.</p>
-          <div class="hero-actions">
-            <a class="btn glow big" href="#get" data-cta>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-              <span class="cta-text">Скачать</span>
-            </a>
-            <a class="btn secondary big" href="#how">Как это работает</a>
+    <!-- ================= Первый экран: дуга дня, солнце стоит там, где оно сейчас у посетителя ================= -->
+    <section class="hero night" aria-labelledby="hero-title">
+      <div class="wrap wide">
+        <div class="vault" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><path d="M0 100A50 100 0 0 1 100 100"/><path class="passed" d="M0 100A50 100 0 0 1 50 0"/></svg><span class="sun" style="left:50%;top:0"></span></div>
+        <div class="hero-text">
+          <h1 id="hero-title"><span>Скажи один раз.</span> <span>Атлас напомнит.</span></h1>
+          <p class="lead">Голосовой помощник для дел, долгов, дней рождения и сна. Говоришь обычными словами, а он записывает, раскладывает по дням и напоминает вовремя.</p>
+          <div class="actions">
+            <a class="btn" href="#get" data-cta><span class="cta-text">Скачать</span></a>
+            <a class="btn secondary" href="#day">Посмотреть, что умеет</a>
           </div>
-          <ul class="hero-facts">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Android, компьютер и iPhone</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Без аккаунтов</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Тёмная тема</li>
-          </ul>
+          <p class="small">Бесплатно, без рекламы и регистрации. По-русски и по-таджикски.</p>
         </div>
+      </div>
+    </section>
 
-        <!-- Телефон нарисован на HTML/CSS. Это картинка-пример, поэтому скрыта от экранного диктора. -->
-        <div class="phone-stage" aria-hidden="true">
-          <div class="phone">
-            <div class="screen">
-              <div class="scr-head"><b>Сегодня</b><span>пт, 19 дек</span></div>
-              <div class="bubble">«Атлас, завтра в 9 позвонить маме»</div>
-              <div class="task t1"><span class="chk"></span><span class="t"><b>Позвонить маме</b><small>Завтра, 9:00</small></span><span class="tag">Важно</span></div>
-              <div class="task t2"><span class="chk"></span><span class="t"><b>Купить хлеб и молоко</b><small>Сегодня, 18:30</small></span><span class="tag">Дело</span></div>
-              <div class="task t3"><span class="chk"></span><span class="t"><b>Али должен 200 сомони</b><small>Долги</small></span><span class="tag">Долг</span></div>
-              <div class="task t4"><span class="chk"></span><span class="t"><b>Лечь спать в 23:00</b><small>Сон · 8 часов</small></span><span class="tag">Сон</span></div>
-              <div class="mic-area">
-                <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
-                <div class="mic-label">Слушаю…</div>
-              </div>
+    <!-- ================= Один день: солнце идёт вместе с прокруткой ================= -->
+    <section class="section" id="day" aria-labelledby="day-title">
+      <div class="wrap wide">
+        <h2 class="big" id="day-title">Один день с Атласом</h2>
+        <p class="section-lead">Листай вниз: солнце пойдёт по дуге от подъёма до сна, а рядом будет то, что в это время можно сказать.</p>
+        <div class="day">
+          <div class="day-sky" aria-hidden="true">
+            <p class="time">07:00</p>
+            <div>
+              <div class="vault" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><path d="M0 100A50 100 0 0 1 100 100"/><path class="passed" d="M0 100A50 100 0 0 1 50 0"/></svg><span class="sun" style="left:50%;top:0"></span></div>
+              <p class="ends"><span>подъём 07:00</span><span>сон 23:00</span></p>
             </div>
           </div>
+          <ol class="moments">
+          <li data-time="07:00" class="now">
+            <p class="time">07:00</p>
+            <h3>Привычки не теряются</h3>
+            <p class="said">«Атлас, я сделал зарядку»</p>
+            <p class="reply">Отметил на сегодня: зарядка. Уже 6 дней подряд!</p>
+            <p class="why">Зарядка, вода, английский, лекарства. Отмечай голосом или одним нажатием и смотри, сколько дней держишься.</p>
+          </li>
+          <li data-time="09:00">
+            <p class="time">09:00</p>
+            <h3>Дела приходят вовремя</h3>
+            <p class="said">«Завтра в 9 позвонить маме»</p>
+            <p class="reply">Добавил: позвонить маме, завтра в 9:00.</p>
+            <p class="why">Важное стоит наверху. Напоминание приходит заранее и в саму минуту, даже без интернета.</p>
+          </li>
+          <li data-time="13:00">
+            <p class="time">13:00</p>
+            <h3>Время находится само</h3>
+            <p class="said">«Мне надо два часа на курсовую»</p>
+            <p class="reply">Добавил: курсовая. Запланировал на сегодня в 15:00.</p>
+            <p class="why">Не знаешь, когда успеть? Атлас сам найдёт свободное окно между парами, делами и сном.</p>
+          </li>
+          <li data-time="18:00">
+            <p class="time">18:00</p>
+            <h3>Долги не забываются</h3>
+            <p class="said">«Али должен мне 200 сомони»</p>
+            <p class="reply">Записал: Али должен тебе 200 сомони.</p>
+            <p class="why">Потом просто спроси: «Кто мне должен?» Долги, которые должен ты, лежат рядом.</p>
+          </li>
+          <li data-time="20:00">
+            <p class="time">20:00</p>
+            <h3>Близкие поздравлены</h3>
+            <p class="said">«У мамы день рождения 5 мая»</p>
+            <p class="reply">Запомнил: Мама, день рождения 5 мая. Напомню за 1 день и в сам день.</p>
+            <p class="why">Дни рождения, годовщины и праздники видны в календаре. Нажми на день и увидишь всё, что на него намечено.</p>
+          </li>
+          <li data-time="22:30">
+            <p class="time">22:30</p>
+            <h3>И выспаться успеваешь</h3>
+            <p class="said">«Во сколько мне лечь спать?»</p>
+            <p class="reply">Сегодня ложись в 23:00, чтобы поспать 8 часов и встать в 7:00.</p>
+            <p class="why">Поспал днём? Атлас учтёт и это, и ночью можно будет лечь позже.</p>
+          </li>
+          </ol>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= Экраны: снимает SiteShotsTest ================= -->
+    <section class="section screens-band" id="screens" aria-labelledby="screens-title">
+      <div class="wrap wide">
+        <h2 class="big" id="screens-title">Так он выглядит</h2>
+        <p class="section-lead">Настоящие экраны приложения, дела на них придуманы для примера.</p>
+        <ul class="screens">
+          <li><img src="img/dela.webp" width="640" height="1387" loading="lazy" alt="Главный экран: дата, дуга дня с солнцем и дела на сегодня и завтра"><b>Дела</b><span>Сколько сделано, сколько осталось и где ты в этом дне.</span></li>
+          <li><img src="img/dolgi.webp" width="640" height="1387" loading="lazy" alt="Долги: тебе должны 285 сомони, ты должен 150 сомони, ниже список людей"><b>Долги</b><span>Кто, сколько и до какого числа. Вернул — смахни.</span></li>
+          <li><img src="img/kalendar.webp" width="640" height="1387" loading="lazy" alt="Календарь на декабрь с днями рождения, праздниками и делами выбранного дня"><b>Календарь</b><span>Дела, долги, дни рождения и праздники на одном листе.</span></li>
+          <li><img src="img/son.webp" width="640" height="1387" loading="lazy" alt="Сон: сегодня ложись в 23:00, поспишь 8 часов, подъём в 7:00"><b>Сон</b><span>Во сколько лечь, чтобы встать бодрым.</span></li>
+        </ul>
+        <dl class="ledger also">
+          <div><dt>Слышит своё имя</dt><dd>На Android скажи «Привет, Атлас», и телефон ответит. Имя он узнаёт сам, без интернета.</dd></div>
+          <div><dt>Понимает <span lang="tg">тоҷикӣ</span></dt><dd><span lang="tg">«Фардо соати даҳ вохӯрӣ дорам»</span> превратится во встречу завтра в 10:00. Пока это проба: иногда ошибается.</dd></div>
+          <div><dt>Работает без интернета</dt><dd>Список дел, напоминания, долги и календарь всегда под рукой. Интернет нужен только ИИ, чтобы понять команду.</dd></div>
+          <div><dt>Не записывает мат</dt><dd>Можно выругаться, но в дела это не попадёт.</dd></div>
+          <div><dt>Показывает, как идёт</dt><dd>Статистика: сколько сделано, что просрочено и сколько дней подряд ты держишься.</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- ================= Выбор устройства ================= -->
     <section class="section get" id="get" aria-labelledby="get-title">
       <div class="wrap wide">
-        <p class="eyebrow">Скачать</p>
-        <h2 class="section-title" id="get-title">Выбери своё устройство</h2>
-        <p class="section-lead">На Android — приложение. На компьютере и iPhone — веб-версия, её можно поставить как значок, как обычное приложение.</p>
+        <h2 class="big" id="get-title">Поставить Атлас</h2>
+        <p class="section-lead">На Android это приложение. На компьютере и iPhone — веб-версия: она ставится со своим значком и открывается как программа. Команды голосом пока понимает только приложение для Android.</p>
+        <div class="devices" role="tablist" aria-label="Устройство">
+          <button class="device" type="button" role="tab" id="tab-android" aria-controls="panel-android" aria-selected="false" data-platform="android" data-cta-label="Скачать для Android">Android</button>
+          <button class="device" type="button" role="tab" id="tab-windows" aria-controls="panel-windows" aria-selected="false" tabindex="-1" data-platform="windows" data-cta-label="Поставить на компьютер">Windows</button>
+          <button class="device" type="button" role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="false" tabindex="-1" data-platform="mac" data-cta-label="Поставить на Mac">Mac</button>
+          <button class="device" type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="false" tabindex="-1" data-platform="iphone" data-cta-label="Поставить на iPhone">iPhone</button>
+        </div>
 
-        <div class="get-box">
-          <div class="devices" role="tablist" aria-label="Устройство">
-            <button class="device" type="button" role="tab" id="tab-android" aria-controls="panel-android" aria-selected="false" data-platform="android" data-cta-label="Скачать для Android">
-              <span class="mine" hidden>Твоё устройство</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
-              Android
-            </button>
-            <button class="device" type="button" role="tab" id="tab-windows" aria-controls="panel-windows" aria-selected="false" tabindex="-1" data-platform="windows" data-cta-label="Установить на Windows">
-              <span class="mine" hidden>Твоё устройство</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-              Windows
-            </button>
-            <button class="device" type="button" role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="false" tabindex="-1" data-platform="mac" data-cta-label="Установить на Mac">
-              <span class="mine" hidden>Твоё устройство</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
-              Mac
-            </button>
-            <button class="device" type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="false" tabindex="-1" data-platform="iphone" data-cta-label="Установить на iPhone">
-              <span class="mine" hidden>Твоё устройство</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 5.5h4"/></svg>
-              iPhone
-            </button>
+        <div class="device-panel first" role="tabpanel" id="panel-android" aria-labelledby="tab-android" tabindex="0">
+          <h3>Android</h3>
+          <p>Приложение для Android 8 и новее. Для голосовых команд нужен свой бесплатный ключ Gemini: приложение покажет, где его взять. Остальное работает и без ключа.</p>
+          <div class="actions">
+            <a class="btn" href="download/">Скачать для Android</a>
+            <a class="btn secondary" href="install.html">Как установить</a>
           </div>
+          <!-- ВЕРСИЯ: при каждом выпуске меняй номер ниже вместе с update.json и download/index.html -->
+          <p class="muted">Версия <strong>0.6.0</strong>. О новых версиях приложение сообщает само.</p>
+        </div>
 
-          <div class="device-panel first" role="tabpanel" id="panel-android" aria-labelledby="tab-android" tabindex="0">
-            <h3>Android</h3>
-            <p>Приложение для Android 8 и новее. Для голосовых команд нужен свой бесплатный ключ Gemini: приложение покажет, где его взять. Остальное работает и без ключа.</p>
-            <div class="actions">
-              <a class="btn" href="download/">Скачать для Android</a>
-              <a class="btn secondary" href="install.html">Как установить</a>
-            </div>
-            <!-- ВЕРСИЯ: при каждом выпуске меняй номер ниже вместе с update.json и download/index.html -->
-            <p class="muted">Версия <strong>0.5.0</strong>. Обновления приложение ставит само.</p>
-          </div>
+        <div class="device-panel" role="tabpanel" id="panel-windows" aria-labelledby="tab-windows" tabindex="0">
+          <h3>Windows</h3>
+          <p>Ставится прямо с сайта, без файла установки: нужен браузер Chrome или Edge (он уже есть в Windows).</p>
+          <ol>
+            <li>Нажми кнопку ниже, откроется Атлас.</li>
+            <li>В окошке нажми <span class="path">Установить</span>.</li>
+            <li>Значок «Атлас» появится в меню «Пуск». Дальше открывай его как обычную программу, интернет для этого не нужен.</li>
+          </ol>
+          <div class="actions"><a class="btn" href="app/#install">Установить на компьютер</a><a class="btn secondary" href="app/">Открыть в браузере</a></div>
+          <p class="muted">Дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом здесь появятся позже, вместе с сервером помощника.</p>
+          <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
+        </div>
 
-          <div class="device-panel" role="tabpanel" id="panel-windows" aria-labelledby="tab-windows" tabindex="0">
-            <h3>Windows</h3>
-            <p>Ставится прямо с сайта, без файла установки: нужен браузер Chrome или Edge (он уже есть в Windows).</p>
-            <ol>
-              <li>Нажми кнопку ниже, откроется Атлас.</li>
-              <li>В окошке нажми <span class="path">Установить</span>.</li>
-              <li>Значок «Атлас» появится в меню «Пуск». Дальше открывай его как обычную программу, интернет для этого не нужен.</li>
-            </ol>
-            <div class="actions"><a class="btn" href="app/#install">Установить на компьютер</a><a class="btn secondary" href="app/">Открыть в браузере</a></div>
-            <p class="muted"><strong>Сейчас:</strong> дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом включатся, когда заработает сервер помощника.</p>
-            <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
-          </div>
+        <div class="device-panel" role="tabpanel" id="panel-mac" aria-labelledby="tab-mac" tabindex="0">
+          <h3>Mac</h3>
+          <ol>
+            <li>Нажми кнопку ниже, откроется Атлас.</li>
+            <li>В Chrome и Edge нажми <span class="path">Установить</span>. В Safari (macOS Sonoma и новее) — <span class="path">Файл → Добавить в Dock</span>.</li>
+            <li>Дальше открывай Атлас из Dock или Launchpad, как обычную программу.</li>
+          </ol>
+          <div class="actions"><a class="btn" href="app/#install">Установить на Mac</a><a class="btn secondary" href="app/">Открыть в браузере</a></div>
+          <p class="muted">Дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом здесь появятся позже, вместе с сервером помощника.</p>
+          <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
+        </div>
 
-          <div class="device-panel" role="tabpanel" id="panel-mac" aria-labelledby="tab-mac" tabindex="0">
-            <h3>Mac</h3>
-            <ol>
-              <li>Нажми кнопку ниже, откроется Атлас.</li>
-              <li>В Chrome и Edge нажми <span class="path">Установить</span>. В Safari (macOS Sonoma и новее) — <span class="path">Файл → Добавить в Dock</span>.</li>
-              <li>Дальше открывай Атлас из Dock или Launchpad, как обычную программу.</li>
-            </ol>
-            <div class="actions"><a class="btn" href="app/#install">Установить на Mac</a><a class="btn secondary" href="app/">Открыть в браузере</a></div>
-            <p class="muted"><strong>Сейчас:</strong> дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом включатся, когда заработает сервер помощника.</p>
-            <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
-          </div>
-
-          <div class="device-panel" role="tabpanel" id="panel-iphone" aria-labelledby="tab-iphone" tabindex="0">
-            <h3>iPhone и iPad</h3>
-            <ol>
-              <li>Открой веб-версию в браузере <strong>Safari</strong>.</li>
-              <li>Нажми кнопку <span class="path">Поделиться</span> (квадрат со стрелкой вверх).</li>
-              <li>Выбери <span class="path">На экран «Домой»</span> и нажми «Добавить».</li>
-            </ol>
-            <div class="actions"><a class="btn" href="app/">Открыть веб-версию</a></div>
-            <p class="muted"><strong>Сейчас:</strong> дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом включатся, когда заработает сервер помощника.</p>
-            <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
-          </div>
+        <div class="device-panel" role="tabpanel" id="panel-iphone" aria-labelledby="tab-iphone" tabindex="0">
+          <h3>iPhone и iPad</h3>
+          <ol>
+            <li>Открой веб-версию в браузере <strong>Safari</strong>.</li>
+            <li>Нажми кнопку <span class="path">Поделиться</span> (квадрат со стрелкой вверх).</li>
+            <li>Выбери <span class="path">На экран «Домой»</span> и нажми «Добавить».</li>
+          </ol>
+          <div class="actions"><a class="btn" href="app/">Открыть веб-версию</a></div>
+          <p class="muted">Дела, долги, привычки, сон, календарь и статистика работают кнопками, без интернета и без регистрации. Команды голосом и текстом здесь появятся позже, вместе с сервером помощника.</p>
+          <!-- СЕРВЕР: когда сервер помощника заработает, убери этот абзац (он есть у Windows, Mac и iPhone). -->
         </div>
       </div>
     </section>
 
-    <!-- ================= Возможности ================= -->
-    <section class="section alt" id="features" aria-labelledby="features-title">
+    <!-- ================= Данные ================= -->
+    <section class="section privacy-band" id="privacy" aria-labelledby="privacy-title">
       <div class="wrap wide">
-        <p class="eyebrow">Возможности</p>
-        <h2 class="section-title" id="features-title">Всё важное — <span class="grad-text">в одном помощнике</span></h2>
-        <p class="section-lead">Говори как с человеком. Помощник сам поймёт, что это: дело, долг, привычка, день рождения или сон.</p>
-        <ul class="feature-grid">
-          <li class="feature reveal">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M8 14h3M8 17h6"/></svg></span>
-            <h3>Дела по дням и важности</h3>
-            <p>Сегодня, завтра или любой день. Важное — наверху, напоминание — точно в срок.</p>
-          </li>
-          <li class="feature reveal ic-teal">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="8.5" cy="14.5" r="1.5"/><circle cx="15.5" cy="14.5" r="1.5"/></svg></span>
-            <h3>Календарь</h3>
-            <p>Нажми на день — и увидишь всё, что на него есть: дела, долги, привычки, сон и важные дни.</p>
-          </li>
-          <li class="feature reveal ic-pink">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 21v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8zM2 21h20M4 16c2 0 2 1.5 4 1.5S10 16 12 16s2 1.5 4 1.5 2-1.5 4-1.5M12 11V7M12 3.5v.5"/></svg></span>
-            <h3>Дни рождения</h3>
-            <p>Скажи: «У мамы день рождения 5 мая». Напомню заранее и утром в сам день.</p>
-          </li>
-          <li class="feature reveal ic-pink">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 7h15a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M3 7l12-4 2 4"/><circle cx="16.5" cy="14" r="1.5"/></svg></span>
-            <h3>Долги</h3>
-            <p>Кто сколько должен тебе и кому должен ты. Спроси голосом: «Кто мне должен?»</p>
-          </li>
-          <li class="feature reveal ic-violet">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><path d="M15 4h3l-3 3h3"/></svg></span>
-            <h3>Сон</h3>
-            <p>Помогает ложиться и вставать в одно время и напоминает, когда пора спать.</p>
-          </li>
-          <li class="feature reveal ic-teal">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></span>
-            <h3>Ежедневные привычки</h3>
-            <p>Зарядка, вода, чтение — отмечай, что сделано сегодня, и не теряй серию.</p>
-          </li>
-          <li class="feature reveal">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
-            <h3>Голос на русском и таджикском</h3>
-            <p>«Привет, Атлас» телефон Android слышит сам, без интернета. Говори по-русски или по-таджикски.</p>
-            <span class="badge-exp"><span lang="tg">тоҷикӣ</span> — экспериментально</span>
-          </li>
-          <li class="feature reveal ic-teal">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 11a8 8 0 0 1 13.7-5.6L20 7.5"/><path d="M20 3v4.5h-4.5"/><path d="M20 13a8 8 0 0 1-13.7 5.6L4 16.5"/><path d="M4 21v-4.5h4.5"/><rect x="9.5" y="11" width="5" height="4" rx="1"/><path d="M10.5 11v-1a1.5 1.5 0 0 1 3 0v1"/></svg></span>
-            <h3>Синхронизация с шифрованием</h3>
-            <p>Одни и те же дела на телефоне и компьютере. Всё шифруется на устройстве — сервер не может прочитать.</p>
-            <span class="badge-exp">скоро</span>
-          </li>
-          <li class="feature reveal ic-violet">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></span>
-            <h3>Тёмная тема</h3>
-            <p>Светлая, тёмная, чёрная или как в системе. Размер текста тоже можно поменять.</p>
-          </li>
-          <li class="feature reveal">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 20v-8M12 20V4M19 20v-5"/></svg></span>
-            <h3>Статистика</h3>
-            <p>Сколько сделано и просрочено, сколько дней подряд ты в деле, как идут привычки. Считается на твоём устройстве.</p>
-          </li>
-          <li class="feature reveal ic-pink">
-            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7-.4 1-1.2 2.3-2.4 3.5M6.6 6.6C4.5 8 3 10 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span>
-            <h3>Без рекламы и слежки</h3>
-            <p>Нет рекламы, аккаунтов и счётчиков. Дела хранятся на твоём устройстве.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= Как это работает ================= -->
-    <section class="section" id="how" aria-labelledby="how-title">
-      <div class="wrap wide">
-        <p class="eyebrow">Как это работает</p>
-        <h2 class="section-title" id="how-title">Четыре шага — и дела под контролем</h2>
-        <p class="section-lead">Не нужно ничего настраивать часами. Помощник сам проведёт по шагам при первом запуске.</p>
-        <ol class="timeline">
-          <li class="reveal">
-            <span class="num" aria-hidden="true">1</span>
-            <div class="step-card"><h3>Установи</h3><p>На Android — приложение, на компьютере и iPhone — веб-версия значком.</p></div>
-          </li>
-          <li class="reveal">
-            <span class="num" aria-hidden="true">2</span>
-            <div class="step-card"><h3>Скажи «Привет, Атлас»</h3><p>Или нажми на микрофон. Помощник ответит: «Слушаю».</p></div>
-          </li>
-          <li class="reveal">
-            <span class="num" aria-hidden="true">3</span>
-            <div class="step-card"><h3>Говори как обычно</h3><p><q>Завтра в 9 позвонить маме</q>, <q>Али должен мне 200 сомони</q>.</p></div>
-          </li>
-          <li class="reveal">
-            <span class="num" aria-hidden="true">4</span>
-            <div class="step-card"><h3>Помощник всё сделает</h3><p>Запишет в нужный день, расставит по важности и напомнит вовремя.</p></div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= Приватность ================= -->
-    <section class="section alt" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap wide">
-        <div class="privacy-card reveal">
-          <div class="privacy-inner">
-            <svg class="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-            <div>
-              <h2 id="privacy-title">Твои дела — только твои</h2>
-              <p>Мы не показываем рекламу и не следим за тобой. Но честно: чтобы понять команду, помощник отправляет ИИ Google Gemini текст команды и часть дел. Если выбран таджикский язык, туда же уходит звук фразы — только для распознавания.</p>
-              <p><a class="btn secondary" href="privacy.html">Подробно о данных</a></p>
-            </div>
-            <ul class="checks">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Дела хранятся на твоём устройстве.</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Нет аккаунтов, рекламы и аналитики — ни в приложении, ни на сайте.</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Сервер помощника не сохраняет текст запросов и звук.</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Слово «Атлас» распознаётся на телефоне, без интернета.</span></li>
-            </ul>
-          </div>
-        </div>
+        <h2 class="big" id="privacy-title">Твои дела остаются у тебя</h2>
+        <p class="section-lead">Без мелкого шрифта: вот что где лежит.</p>
+        <dl class="ledger">
+          <div><dt>На твоём устройстве</dt><dd>Все дела, долги, дни рождения, привычки и сон. Мы их не видим и к себе не копируем.</dd></div>
+          <div><dt>Уходит в Google Gemini</dt><dd>Текст команды и часть дел, без которых её не понять. Если выбран таджикский язык, то и звук самой фразы. Поэтому не диктуй пароли и номера карт.</dd></div>
+          <div><dt>Чего нет совсем</dt><dd>Рекламы, счётчиков посещений и продажи данных.</dd></div>
+        </dl>
+        <p class="actions"><a class="btn secondary" href="privacy.html">Политика конфиденциальности</a></p>
       </div>
     </section>
 
     <!-- ================= Вопросы ================= -->
     <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="wrap wide">
-        <p class="eyebrow">Вопросы</p>
-        <h2 class="section-title" id="faq-title">Частые вопросы</h2>
+        <h2 class="big" id="faq-title">Что ещё спрашивают</h2>
         <div class="faq">
           <details>
-            <summary>Это бесплатно?</summary>
-            <div class="answer">
-              <p>Да. Чтобы бесплатных запросов к ИИ хватало всем, их число в день ограничено. Если лимит закончился, помощник скажет об этом — попробуй позже или завтра.</p>
-            </div>
+            <summary>Это правда бесплатно?</summary>
+            <div class="answer"><p>Да. Приложение бесплатное, рекламы в нём нет. Для голосовых команд на Android нужен свой ключ Gemini, Google даёт его бесплатно. Число бесплатных запросов в день ограничивает Google: если они кончились, Атлас скажет об этом, а кнопки продолжат работать.</p></div>
           </details>
           <details>
-            <summary>Понимает ли помощник таджикский язык?</summary>
-            <div class="answer">
-              <p>Да, пока экспериментально. В настройках голоса выбери язык <span lang="tg">«Тоҷикӣ»</span> или «Авто». Тогда звук фразы (до 20 секунд) отправляется через сервер помощника в Google Gemini, чтобы превратить его в текст. Сервер звук не сохраняет.</p>
-              <p>Распознавание может ошибаться — проверяй, что записалось. Слово «Атлас» телефон по-прежнему слышит сам, без интернета.</p>
-            </div>
+            <summary>Что такое ключ Gemini и сложно ли его получить?</summary>
+            <div class="answer"><p>Это строка букв и цифр, которая пускает приложение к ИИ от Google. Приложение само откроет нужную страницу: войди в Google, нажми «Создать ключ», скопируй и вставь. По правилам Google ключ можно получить с 18 лет. Ключ хранится только на твоём телефоне. Никому его не показывай.</p></div>
+          </details>
+          <details>
+            <summary>Он всё время меня подслушивает?</summary>
+            <div class="answer"><p>Нет. Имя «Атлас» телефон узнаёт сам, без интернета, и этот звук никуда не отправляет и не записывает. Команду он слушает только после того, как ты его позвал. Пока телефон ждёт имя, в шторке видно уведомление. Это можно выключить и звать помощника кнопкой.</p></div>
           </details>
           <details>
             <summary>Нужен ли интернет?</summary>
-            <div class="answer">
-              <p>Чтобы ИИ понял команду — да. Без интернета команда сохранится как заметка и отправится позже. Список дел и напоминания работают и без интернета.</p>
-            </div>
+            <div class="answer"><p>Чтобы ИИ понял команду, да. Без интернета команда сохранится как заметка и отправится позже. Список дел и напоминания работают и так.</p></div>
           </details>
           <details>
-            <summary>Где хранятся мои дела?</summary>
-            <div class="answer">
-              <p>На твоём устройстве. Чтобы понять команду, ИИ получает текст команды и часть дел. Что именно и куда — подробно на странице <a href="privacy.html">Конфиденциальность</a>.</p>
-            </div>
+            <summary>Безопасно ли ставить приложение не из Google Play?</summary>
+            <div class="answer"><p>Скачивай только со <a href="download/">страницы скачивания</a> этого сайта: там есть отпечаток подписи, чтобы проверить файл. Если кто-то просит удалить приложение и поставить «новое» из чата, это обман.</p></div>
           </details>
           <details>
-            <summary>Есть ли версия для iPhone и компьютера?</summary>
-            <div class="answer">
-              <p>Да, это веб-версия. Её можно поставить как программу: на компьютере — через Chrome или Edge, на iPhone — через Safari. Как — смотри в блоке <a href="#get">«Выбери своё устройство»</a>.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Как обновлять приложение на Android?</summary>
-            <div class="answer">
-              <p>Скачивать заново не нужно. Приложение само проверяет обновления раз в день. Проверить вручную: <span class="path">Настройки → Обновления → Проверить обновление</span>. Новая версия встанет поверх старой, все данные сохранятся.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Безопасно ли ставить APK не из Google Play?</summary>
-            <div class="answer">
-              <p>Скачивай только со <a href="download/">страницы скачивания</a> этого сайта. Там же будет отпечаток подписи, чтобы проверить файл. Если кто-то просит удалить приложение и поставить «новое» из чата — это обман.</p>
-            </div>
+            <summary>Как обновлять приложение?</summary>
+            <div class="answer"><p>Заново скачивать не нужно. Приложение раз в день проверяет, есть ли новая версия, и предлагает поставить её. Все дела останутся на месте. Проверить самому: <span class="path">Настройки → Обновления → Проверить обновление</span>.</p></div>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- ================= Финальный призыв ================= -->
-    <section class="section alt final" aria-labelledby="final-title">
+    <section class="final night" aria-labelledby="final-title">
       <div class="wrap wide">
-        <h2 class="section-title" id="final-title">Попробуй — <span class="grad-text">скажи «Привет, Атлас»</span></h2>
-        <p class="section-lead">Меньше забытых дел и долгов, больше сна. Без рекламы и слежки.</p>
-        <div class="actions">
-          <a class="btn glow big" href="#get">Выбрать устройство</a>
-          <a class="btn secondary big" href="install.html">Инструкция</a>
-        </div>
+        <h2 class="big" id="final-title">Что тебе нельзя забыть завтра?</h2>
+        <p>Скажи это Атласу сегодня.</p>
+        <div class="actions"><a class="btn" href="#get">Поставить Атлас</a></div>
       </div>
     </section>
   </main>
 
-  <footer class="site">
-    <div class="wrap wide foot-grid">
-      <div>
-        <a class="brand" href="./">
-          <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" rx="12" fill="#2c55e0"/><rect x="19" y="10" width="10" height="18" rx="5" fill="#fff"/><path d="M14 24a10 10 0 0 0 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M24 34v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
-          Атлас — ИИ-помощник по делам
-        </a>
-        <p>Без рекламы и без трекеров.</p>
-      </div>
-      <div>
-        <a href="./">Главная</a> ·
-        <a href="install.html">Инструкция</a> ·
-        <a href="privacy.html">Конфиденциальность</a> ·
-        <a href="download/">Скачать</a>
-      </div>
+  <footer class="site night">
+    <div class="wrap wide">
+      <p class="foot-name">Атлас</p>
+      <p>Голосовой помощник по делам. Без рекламы и слежки.</p>
+      <a href="./">Главная</a>
+      <a href="install.html">Инструкция</a>
+      <a href="privacy.html">Конфиденциальность</a>
+      <a href="download/">Скачать</a>
     </div>
   </footer>
 </body>

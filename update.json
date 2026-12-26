@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/amiralijonov2050-svg/atlas/releases/download/v0.5.0/Atlas-0.5.0.apk",
-  "sha256": "b020942716a810a6618d48166293ddff502e0efb0084fe47705e72dcd4878e40",
-  "sizeBytes": 34761406,
-  "notes": "Что нового: календарь, дни рождения и важные дни, статистика, «Привет, Атлас» без случайных включений, темы, таджикская речь (экспериментально)."
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/amiralijonov2050-svg/atlas/releases/download/v0.6.0/Atlas-0.6.0.apk",
+  "sha256": "c299a117f2a9313783596610aca245b4f2b6202867c9fab215d8a856b1703d18",
+  "sizeBytes": 34811703,
+  "notes": "Что нового: новый вид — лазурит и золото, дуга дня с солнцем на главном экране, мат не записывается, суммы в сомони больше не превращаются в сумы."
 }
